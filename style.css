@@ -1,0 +1,145 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+}
+
+/* MAIN CONTAINER */
+.password-generator-container {
+    background-color: blanchedalmond;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    width: 420px;
+}
+
+/* OUTPUT FIELD */
+.output-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* INPUT FIELD */
+input {
+    border: none;
+    background: white;
+    outline: none;
+    font-size: 18px;
+    letter-spacing: 2px;
+    width: 100%;
+    font-family: 'Courier New', monospace;
+}
+
+input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* OPTIONS (CHECKBOX FIXED) */
+.options {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.options label:hover {
+    color: #4CAF50;
+}
+
+.options input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* BUTTON */
+.gen-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.gen-btn:hover {
+    background-color: #45a049;
+}
+
+.gen-btn:active {
+    transform: scale(0.96);
+}
+
+/* COPY ICON */
+.fa-copy {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s ease;
+}
+
+.fa-copy:hover {
+    opacity: 1;
+    color: #4CAF50;
+}
+
+/* STRENGTH BAR */
+.strength-container {
+    height: 8px;
+    background: #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+    background: red;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+#strength-text {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* COPY MESSAGE */
+.message {
+    position: fixed;
+    top: 20px;
+    right: -300px;
+    background: lightgreen;
+    padding: 12px 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    font-size: 16px;
+    transition: right 0.5s ease;
+}
+
+/* ACTIVE STATE (SLIDE IN) */
+.message.active {
+    right: 20px;
+}
